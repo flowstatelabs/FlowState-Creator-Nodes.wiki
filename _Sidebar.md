@@ -6,7 +6,7 @@
 ### [[FlowState Flux Engine]]
 ### [[FlowState Latent Source]]
 ### [[FlowState Simple Latent]]
-### [[FlowState Video Creator]]
+### [[🌊🎥 FlowState Video Creator]]
 ### [[FlowState WAN Studio]]
 # **[[Releases]]**
 # **[[Sponsorship]]**
