@@ -1,6 +1,6 @@
-# * **Home**
-# * **[[Installation]]**
-# * **Nodes**
+# **[[Home]]**
+# **[[Installation]]**
+# **Nodes**
     * [[FlowState Chef]]
     * [[FlowState Chef Ingredients]]
     * [[FlowState Flux Engine]]
@@ -8,6 +8,6 @@
     * [[FlowState Simple Latent]]
     * [[FlowState Video Creator]]
     * [[FlowState WAN Studio]]
-* **[[Releases]]**
-* **[[Sponsorship]]**
-* **[[Upcoming]]**
+# **[[Releases]]**
+# **[[Sponsorship]]**
+# **[[Upcoming]]**
