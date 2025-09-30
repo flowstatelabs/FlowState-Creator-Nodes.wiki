@@ -1,13 +1,12 @@
-# 🎉 Releases - Current v0.2.0
+# 🎉 Releases - Current v1.0.0
 
 This page documents the major milestones and releases for the FlowState Creator Nodes project.
 
-
 ---
 
-### 🔥 Major Release - 🌊🎬 FlowState Chef & Chef Ingredients!
+### 🔥 Major Release - 🌊👩🏻‍🍳 FlowState Chef & Chef Ingredients!
 **Date:** 2025-09-30
-Introducing the 🌊👩🏻‍🍳 FlowState Chef and 🧑‍🍳 FlowState Chef Ingredients nodes! This is a revolutionary two-stage pipeline designed for powerful, instruction-based image editing and refinement. It combines the advanced image editing capabilities of Qwen with the high-quality refinement of FLUX into a single, cohesive, and incredibly efficient workflow.
+Introducing the 🌊👩🏻‍🍳 FlowState Chef and 🌊🥗 FlowState Chef Ingredients nodes! This is a revolutionary two-stage pipeline designed for powerful, instruction-based image editing and refinement. It combines the advanced image editing capabilities of Qwen with the high-quality refinement of FLUX into a single, cohesive, and incredibly efficient workflow.
 
 * Instruction-Based Image Editing: Use the new dual-prompt system to give direct commands to the Qwen model (e.g., "place the woman on the left, change the man's shirt to blue") and then use a separate, descriptive prompt to guide the final FLUX refinement.
 
