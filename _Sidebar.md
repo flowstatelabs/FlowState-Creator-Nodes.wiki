@@ -1,8 +1,8 @@
 # **[[Home]]**
 # **[[Installation]]**
 # **Nodes**
-    ## * [[FlowState Chef]]
-    * ## [[FlowState Chef Ingredients]]
+##    * [[FlowState Chef]]
+    * [[FlowState Chef Ingredients]]
     * [[FlowState Flux Engine]]
     * [[FlowState Latent Source]]
     * [[FlowState Simple Latent]]
