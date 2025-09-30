@@ -1,6 +1,6 @@
-* **Home**
-* **[[Installation]]**
-* **Nodes**
+# * **Home**
+# * **[[Installation]]**
+# * **Nodes**
     * [[FlowState Chef]]
     * [[FlowState Chef Ingredients]]
     * [[FlowState Flux Engine]]
