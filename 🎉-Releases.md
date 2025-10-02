@@ -1,6 +1,14 @@
-# 🎉 Releases - Current v1.0.0
+# Current v1.0.1
 
 This page documents the major milestones and releases for the FlowState Creator Nodes project.
+
+---
+
+### 🤏 Minor Release - Small FlowState Chef & WAN Studio Updates
+**Date:** 2025-10-01
+* Added Tiled Decoding to WAN Studio to help the decoding bottleneck with larger videos.
+
+* Updated the Chef stage execution pipeline to make the loading a little more efficient.
 
 ---
 
