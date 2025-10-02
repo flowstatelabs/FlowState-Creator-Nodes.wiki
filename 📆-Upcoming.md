@@ -1,10 +1,9 @@
-## 🌊🚒 FlowState Flux Engine
-* Detail Daemon Integration
+# 📆 Upcoming
 
 ---
 
-## 🌊⚡ FlowState Quick Edit
-* Introduction of FlowState Quick Edit: a two-stage node that performs a rapid base edit and then applies a high-detail refinement pass to the result.
+## 🌊🚒 FlowState Flux Engine
+* Detail Daemon Integration
 
 ---
 
