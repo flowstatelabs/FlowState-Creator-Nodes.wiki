@@ -7,7 +7,7 @@
 ### [[🌊🌱 FlowState Latent Source]]
 ### [[🌊👌 FlowState Simple Latent]]
 ### [[🌊🎥 FlowState Video Creator]]
-### [[🌊🎬 FlowState WAN Studio]]
+### [[🌊🍿 FlowState WAN Studio]]
 # **[[🎉 Releases]]**
 # **[[💸 Sponsorship]]**
 # **[[📆 Upcoming]]**
