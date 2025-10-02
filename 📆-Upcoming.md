@@ -1,5 +1,6 @@
 </br></br>
-## 🌊🚒 FlowState Flux Engine
+
+## 🌊🚒 FlowState Flux Engine Updates
 * Detail Daemon Integration
 
 ---
