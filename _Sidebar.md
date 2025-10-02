@@ -1,5 +1,5 @@
 # **[[Home]]**
-# **[[Installation]]**
+# **[[💾 Installation]]**
 # **Nodes**
 ### [[🌊👩🏻‍🍳 FlowState Chef]]
 ### [[🌊🥗 FlowState Chef Ingredients]]
@@ -8,6 +8,6 @@
 ### [[🌊👌 FlowState Simple Latent]]
 ### [[🌊🎥 FlowState Video Creator]]
 ### [[🌊🎬 FlowState WAN Studio]]
-# **[[Releases]]**
+# **[[🎉 Releases]]**
 # **[[Sponsorship]]**
 # **[[Upcoming]]**
