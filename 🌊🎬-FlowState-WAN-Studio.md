@@ -1,4 +1,3 @@
-### [🌊🎬 FlowState WAN Studio](https://github.com/flowstateeng/FlowState-Creator-Nodes/blob/main/FlowState_WANStudio.py)
 An all-in-one studio for generating high-quality video using a dual-model WAN pipeline.
 
 A complete video generation pipeline that seamlessly combines:
