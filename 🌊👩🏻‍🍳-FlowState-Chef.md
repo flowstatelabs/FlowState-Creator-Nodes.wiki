@@ -1,5 +1,3 @@
-# 🌊👩🏻‍🍳 FlowState Chef
-
 The powerhouse of the Chef pipeline. This node executes a two-stage, instruction-based image editing and refinement workflow.
 
 - An all-in-one image editing pipeline that seamlessly combines:
