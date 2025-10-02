@@ -1,4 +1,3 @@
-### [🌊🥗 FlowState Chef Ingredients](https://github.com/flowstateeng/FlowState-Creator-Nodes/blob/main/FlowState_Chef_Ingredients.py)
 The user-friendly input node for the FlowState Chef pipeline.
 
 - Prepare your recipe for the Chef. This node gathers and prepares all the necessary inputs:
