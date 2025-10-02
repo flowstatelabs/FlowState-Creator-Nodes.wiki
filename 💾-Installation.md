@@ -1,5 +1,3 @@
-## 💾 Installation
-
 ### Method 1.
 1. Open the ComfyUI Manager
 2. Click "Custom Nodes Manager"
