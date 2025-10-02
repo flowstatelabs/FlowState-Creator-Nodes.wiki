@@ -8,7 +8,7 @@ The powerhouse of the Chef pipeline. This node executes a two-stage, instruction
 - Full control over both stages, including models, LoRAs, VAEs, samplers, and more.
 
 <p align="center">
-<img width='650' src='https://github.com/flowstateeng/FlowState-Creator-Nodes/blob/main/imgs/FlowState%2520Chef.png' alt='FS Chef Image'/>
+<img width='650' src='https://github.com/flowstateeng/FlowState-Creator-Nodes/blob/main/imgs/FlowState%20Chef.png' alt='FS Chef Image'/>
 </p>
 
 **Inputs**
