@@ -9,5 +9,5 @@
 ### [[🌊🎥 FlowState Video Creator]]
 ### [[🌊🎬 FlowState WAN Studio]]
 # **[[🎉 Releases]]**
-# **[[Sponsorship]]**
-# **[[Upcoming]]**
+# **[[💸 Sponsorship]]**
+# **[[📆 Upcoming]]**
