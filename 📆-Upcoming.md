@@ -1,7 +1,3 @@
-# 📆 Upcoming
-
----
-
 ## 🌊🚒 FlowState Flux Engine
 * Detail Daemon Integration
 
